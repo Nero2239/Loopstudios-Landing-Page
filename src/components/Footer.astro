@@ -4,9 +4,9 @@
       <img src="images/logo.svg" alt="Loopstudios" class="w-36" />
       <nav class="flex flex-col md:flex-row items-center gap-4 md:gap-6">
         {['About', 'Careers', 'Events', 'Products', 'Support'].map(item => (
-          <a href="#" class="text-white text-sm font-[Alata] relative group">
+          <a href="#" class="neon-text text-sm font-[Alata] relative group">
             {item}
-            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-0 h-px bg-white transition-all duration-300 group-hover:w-2/3"></span>
+            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-0 h-px bg-cyan-400 transition-all duration-300 group-hover:w-2/3"></span>
           </a>
         ))}
       </nav>
@@ -20,12 +20,12 @@
           { icon: 'images/icon-instagram.svg', alt: 'Instagram' },
         ].map(s => (
           <a href="#" class="relative group">
-            <img src={s.icon} alt={s.alt} class="w-5" />
-            <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-0 h-px bg-white transition-all duration-300 group-hover:w-full"></span>
+            <img src={s.icon} alt={s.alt} class="w-5" style="filter: brightness(0) invert(1);" /> <!-- Make icons white/neon -->
+            <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-0 h-px bg-cyan-400 transition-all duration-300 group-hover:w-full"></span>
           </a>
         ))}
       </div>
-      <p class="text-gray-500 text-sm font-[Alata]">© 2021 Loopstudios. All rights reserved.</p>
+      <p class="text-cyan-300 text-sm font-[Alata]">© 2021 Loopstudios. All rights reserved.</p>
     </div>
   </div>
 </footer>
